@@ -1,18 +1,3 @@
-## Hi, my name is Isac
-I'm a software technology student exploring systems programming, backend development, and data-related projects.
-I learn primarily by building small projects and increasing complexity over time.  
-
-
-### Interests & Direction
-- Systems programming and understanding how software works under the hood  
-- Backend development and databases  
-- Data analysis and early machine learning exploration  
-
-
-### Tech Stack
-I mainly work in C at the moment, exploring low-level programming and system concepts through personal projects.
-I also use Java occasionally, Python for scripting and data-related tasks, and work comfortably with Git in my projects.
-
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![CMake](https://img.shields.io/badge/CMake-064F8C?style=for-the-badge&logo=cmake&logoColor=white)
